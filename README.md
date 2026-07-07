@@ -1,5 +1,5 @@
 🤖 RAG Integration with LLMOps
-An end-to-end Retrieval-Augmented Generation (RAG) application built using modern LLMOps practices. This project enables users to ask questions over custom documents while leveraging semantic search, vector databases, and Large Language Models (LLMs) to generate accurate, context-aware responses. Demo Link : https://shanthi.pages.dev/
+An end-to-end Retrieval-Augmented Generation (RAG) application built using modern LLMOps practices. This project enables users to ask questions over custom documents while leveraging semantic search, vector databases, and Large Language Models (LLMs) to generate accurate, context-aware responses.
 📌 Project Overview
 This project demonstrates how Retrieval-Augmented Generation (RAG) can be integrated with LLMOps workflows to build scalable and production-ready AI applications.
 
